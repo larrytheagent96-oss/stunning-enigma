@@ -6,3 +6,5 @@ dist/
 longform-workspace/
 *.partial.*
 packaging/ffmpeg/
+# Local secrets written by `elevenlabs onboard`
+/.env
